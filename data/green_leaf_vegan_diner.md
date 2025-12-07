@@ -1,0 +1,3 @@
+Restaurant: Green Leaf Vegan Diner  
+Location: Leipzig Südvorstadt  
+Description: Green Leaf Vegan Diner is a fully plant-based restaurant focusing on comfort food and colorful bowls. The menu includes a creamy vegan curry with coconut milk and vegetables, baked sweet potato with chickpeas, and several burger options made from lentils or pea-protein patties. They also serve large salad bowls with quinoa, roasted vegetables, and tahini dressing. Most mains cost between 10 and 13 euros, and there is a rotating weekly special under 9.90 euros. The diner has a relaxed, cozy vibe and is popular for casual dinners and weekend meetups among vegan and vegetarian guests.

@@ -1,0 +1,3 @@
+Restaurant: Steinweg Grillhaus  
+Location: Leipzig Gohlis  
+Description: Steinweg Grillhaus is a neighborhood grill restaurant known for generous portions and hearty meat dishes. The mixed grill platter with beef, chicken, and sausage is one of the most popular orders and comes with crispy sweet potato fries and a side salad. The menu also features classic schnitzel, grilled vegetables, and a children’s menu. Most main dishes cost between 14 and 18 euros, and there is a family combo for two adults and two children. The atmosphere is casual and lively in the evenings, making it a typical choice for weekend dinners and small celebrations.

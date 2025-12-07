@@ -1,0 +1,3 @@
+Restaurant: Mitte Noodle Bar  
+Location: Leipzig city center  
+Description: Mitte Noodle Bar is a casual Asian-inspired restaurant that specializes in ramen and stir-fried noodles. Their signature dishes are ramen with slow-cooked pork broth, spicy miso ramen with chili oil, and vegetarian ramen with marinated tofu. Guests can also order wok-fried udon with vegetables or chicken, plus small sides like gyoza and edamame. Prices for main dishes range from 11 to 14 euros, and there is a quick lunch menu for office workers from 12:00 to 14:30. The interior is modern and lively, making it a good option for an informal dinner with friends.

@@ -1,0 +1,3 @@
+Restaurant: Elster Ufer Café  
+Location: Leipzig, by the Weiße Elster river  
+Description: Elster Ufer Café is a quiet riverside coffee shop popular with students who come to study in the morning. The menu focuses on light breakfast and brunch: homemade spinach-feta quiche, fresh croissants, yogurt bowls with seasonal fruit, and a daily soup. They offer a student lunch combo with soup and a small salad for 8.50 euros, available on weekdays until 14:00. Drinks include specialty coffee, loose-leaf tea, and homemade lemonade. The atmosphere is calm on weekday mornings, with large tables, power outlets, and reliable Wi-Fi, but it gets busier on sunny weekend afternoons.
